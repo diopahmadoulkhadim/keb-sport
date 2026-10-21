@@ -1,28 +1,24 @@
-# Checklist avant mise en ligne
+# Checklist avant mise en ligne — mise à jour octobre 2026
 
-Remplacez chaque élément provisoire. Cochez au fur et à mesure.
+## Contact (fait)
+- [x] Numéro WhatsApp Assistante : 77 470 05 54 (Mawoury Ba) — `js/main.js`
+- [x] Manager : M. Pape Amadou Fall — +221 78 534 82 82 (téléphone + WhatsApp) — page Contact
+- [x] Email : contact.kebsport@gmail.com (partout)
+- [x] Adresse : Avenue Cheikh Akhmadou Bamba, Escale, Kébémer, Sénégal
+- [x] Lien Google Maps (recherche adresse) sur la page Contact
+- [x] « Gérante » → « Assistante »
 
-## Contact (à changer partout)
-- [x] Numéro WhatsApp et téléphone affiché : 77 470 05 54 (Mawoury Ba, gérante) : `js/main.js` (`KEBS_WHATSAPP`), `index.html`, `about.html`, `contact.html`
-- [ ] Email `contact@kebssport.sn` : `index.html`, `about.html`, `contact.html`
-- [ ] Adresse (actuellement « Sénégal ») et horaires `06h00 – 22h00` : `contact.html`
-- [ ] Carte Google Maps : bloc `map-box` et commentaire modèle dans `contact.html`
+## Contenu & design (fait)
+- [x] Animation progressive du texte de bienvenue (hero)
+- [x] Carrousel de photos par discipline (Fitness, Musculation, Karaté, Football, Préparation physique, Taekwondo)
+- [x] Football ajouté aux activités
+- [x] Section Préparation physique (collective + individuelle)
+- [x] Section « L'amical des adhérents »
+- [x] Bannières page-header et CTA plus lumineuses (moins de noir)
 
-## Contenu
-- [ ] Tarifs officiels : `pricing.html` **et** les options du formulaire dans `signup.html`
-- [ ] Supprimer le bandeau jaune « Tarifs indicatifs pour la maquette » : `pricing.html` (visible par les visiteurs)
-- [ ] Planning réel + supprimer le bandeau « Planning indicatif » et le texte « Exemple de planning » : `schedule.html`
-- [ ] Vrais coachs (noms, spécialités, photos, liens Facebook/Instagram) : `coaches.html`
-- [ ] Chiffres 10+ ans, 500+ membres, 15+ programmes : `index.html`, `about.html` (mettre les vrais chiffres)
-- [ ] Séance d'essai gratuite : `index.html` et `signup.html` (retirer si non proposée)
-
-## Images
-- [x] Logo (`images/logo.png`), bannière (`images/hero/banner.jpg`) et photos de galerie (`images/gallery/`) : en place
-- [ ] Coachs : les 4 portraits de `images/coaches/` sont découpés dans la photo d'équipe. Faites correspondre les **noms, spécialités et années** de `coaches.html` aux vraies personnes (les noms actuels sont fictifs)
-- [ ] `images/gallery/musculation.jpg` ressemble à une photo d'une autre salle : remplacez-la par une photo de votre salle
-- [ ] Légendes de la galerie (`gallery.html`) : vérifiez qu'elles correspondent aux photos
-
-## Mise en ligne
-- [ ] Hébergement gratuit (Netlify Drop ou GitHub Pages), puis nom de domaine
-- [ ] Fiche Google Business
-- [ ] Aperçu des liens partagés : une fois le domaine connu, ajouter dans le `<head>` de chaque page `<meta property="og:image" content="https://VOTRE-DOMAINE/images/hero/banner.jpg">` (et repasser `twitter:card` à `summary_large_image`)
+## À confirmer côté salle
+- [ ] Tarifs officiels (pricing.html + signup.html)
+- [ ] Planning réel (schedule.html)
+- [ ] Vrais noms / spécialités des coachs
+- [ ] Photos 100 % authentiques de la salle si besoin de remplacer les visuels génériques (Unsplash)
+- [ ] Google Search Console + fiche Google Business
