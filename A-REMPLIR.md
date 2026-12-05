@@ -3,15 +3,15 @@
 Remplacez chaque élément provisoire. Cochez au fur et à mesure.
 
 ## Contact (à changer partout)
-- [x] Numéro WhatsApp et téléphone affiché : 77 470 05 54 (Mawoury Ba, gérante) : `js/main.js` (`KEBS_WHATSAPP`), `index.html`, `about.html`, `contact.html`
-- [ ] Email `contact@KEB'SPORT.sn` : `index.html`, `about.html`, `contact.html`
-- [ ] Adresse (actuellement « Sénégal ») et horaires `06h00 – 22h00` : `contact.html`
+- [x] Numéro WhatsApp et téléphone affiché : +221 78 534 82 82 : `js/main.js` (`KEBS_WHATSAPP`), `index.html`, `about.html`, `contact.html`
+- [x] Email `contact.kebsport@gmail.com` : `index.html`, `about.html`, `contact.html`
+- [x] Adresse : Avenue Cheikh Akhmadou Bamba, Escale Kébémèr, Kébémèr, Sénégal : `contact.html`
 - [ ] Carte Google Maps : bloc `map-box` et commentaire modèle dans `contact.html`
 
 ## Contenu
 - [ ] Tarifs officiels : `pricing.html` **et** les options du formulaire dans `signup.html`
 - [ ] Supprimer le bandeau jaune « Tarifs indicatifs pour la maquette » : `pricing.html` (visible par les visiteurs)
-- [ ] Planning réel + supprimer le bandeau « Planning indicatif » et le texte « Exemple de planning » : `schedule.html`
+- [x] Page Planning supprimée à la demande : horaires des activités conservés sur les pages Tarifs et Karaté.
 - [ ] Vrais coachs (noms, spécialités, photos, liens Facebook/Instagram) : `coaches.html`
 - [ ] Chiffres 10+ ans, 500+ membres, 15+ programmes : `index.html`, `about.html` (mettre les vrais chiffres)
 - [ ] Séance d'essai gratuite : `index.html` et `signup.html` (retirer si non proposée)
