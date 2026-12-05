@@ -1,4 +1,4 @@
-/* Numéro WhatsApp (format international, sans + ni espaces). Numéro de Mawoury Ba, gérante. */
+/* Numéro WhatsApp de KEB'SPORT (format international, sans + ni espaces). */
 var KEBS_WHATSAPP = "221785348282";
 
 document.addEventListener('DOMContentLoaded', () => {
